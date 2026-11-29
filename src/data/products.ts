@@ -1,4 +1,5 @@
 import type { CategorySlug, Product } from '../types';
+import { assetUrl } from '../utils/assetUrl';
 
 export const CATEGORY_CARDS: Array<{
   slug: CategorySlug;
@@ -7,22 +8,22 @@ export const CATEGORY_CARDS: Array<{
 }> = [
   {
     slug: 'table-lamps',
-    image: '/products/table-ceramic-studio.jpg',
+    image: assetUrl('products/table-ceramic-studio.jpg'),
     imageKind: 'interior',
   },
   {
     slug: 'floor-lamps',
-    image: '/products/99798-interior.jpg',
+    image: assetUrl('products/99798-interior.jpg'),
     imageKind: 'interior',
   },
   {
     slug: 'pendant-lights',
-    image: '/products/99635-interior.jpg',
+    image: assetUrl('products/99635-interior.jpg'),
     imageKind: 'interior',
   },
   {
     slug: 'wall-sconces',
-    image: '/images/category-sconce.jpg',
+    image: assetUrl('images/category-sconce.jpg'),
     imageKind: 'interior',
   },
 ];
@@ -45,11 +46,11 @@ export const PRODUCTS: Product[] = [
     priceEur: 340,
     featuredRank: 1,
     isNew: true,
-    cardImage: '/products/table-ceramic-studio.jpg',
+    cardImage: assetUrl('products/table-ceramic-studio.jpg'),
     cardImageKind: 'interior',
     images: [
       {
-        src: '/products/table-ceramic-studio.jpg',
+        src: assetUrl('products/table-ceramic-studio.jpg'),
         alt: { en: 'Solis Ceramic Table Lamp studio view', ru: 'Настольная лампа Solis — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 40, radius: 52 },
@@ -111,18 +112,18 @@ export const PRODUCTS: Product[] = [
     materials: ['Ceramic', 'Brass'],
     priceEur: 520,
     featuredRank: 2,
-    cardImage: '/products/390068-studio.png',
+    cardImage: assetUrl('products/390068-studio.png'),
     cardImageKind: 'studio',
-    eveningImage: '/products/390068-evening.jpg',
+    eveningImage: assetUrl('products/390068-evening.jpg'),
     images: [
       {
-        src: '/products/390068-studio.png',
+        src: assetUrl('products/390068-studio.png'),
         alt: { en: 'Kuro Floor Lamp front elevation', ru: 'Торшер Kuro — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 52, y: 18, radius: 54 },
       },
       {
-        src: '/products/390068-evening.jpg',
+        src: assetUrl('products/390068-evening.jpg'),
         alt: { en: 'Kuro Floor Lamp evening study', ru: 'Торшер Kuro — вечернее освещение' },
         kind: 'evening',
         glowOrigin: { x: 51, y: 49, radius: 48 },
@@ -185,17 +186,17 @@ export const PRODUCTS: Product[] = [
     priceEur: 365,
     featuredRank: 3,
     isNew: true,
-    cardImage: '/products/99635-studio.png',
+    cardImage: assetUrl('products/99635-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/99635-studio.png',
+        src: assetUrl('products/99635-studio.png'),
         alt: { en: 'Lyra Brass Pendant studio cutout', ru: 'Подвес Lyra — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 80, radius: 46 },
       },
       {
-        src: '/products/99635-interior.jpg',
+        src: assetUrl('products/99635-interior.jpg'),
         alt: { en: 'Lyra Pendant in quiet Scandinavian living room', ru: 'Подвес Lyra в скандинавском интерьере' },
         kind: 'interior',
         glowOrigin: { x: 35, y: 36, radius: 44 },
@@ -257,17 +258,17 @@ export const PRODUCTS: Product[] = [
     materials: ['Oak'],
     priceEur: 425,
     featuredRank: 4,
-    cardImage: '/products/99798-studio.png',
+    cardImage: assetUrl('products/99798-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/99798-studio.png',
+        src: assetUrl('products/99798-studio.png'),
         alt: { en: 'Kvadrat Oak Floor Lamp studio view', ru: 'Торшер Kvadrat — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 20, radius: 50 },
       },
       {
-        src: '/products/99798-interior.jpg',
+        src: assetUrl('products/99798-interior.jpg'),
         alt: { en: 'Kvadrat Oak Floor Lamp in serene living space', ru: 'Торшер Kvadrat в интерьере гостиной' },
         kind: 'interior',
         glowOrigin: { x: 24, y: 31, radius: 46 },
@@ -329,23 +330,23 @@ export const PRODUCTS: Product[] = [
     materials: ['Opal Glass', 'Brass'],
     priceEur: 680,
     featuredRank: 5,
-    cardImage: '/products/390537-studio.png',
+    cardImage: assetUrl('products/390537-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/390537-studio.png',
+        src: assetUrl('products/390537-studio.png'),
         alt: { en: 'Vela IV Linear Pendant studio view', ru: 'Подвес Vela IV — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 78, radius: 58 },
       },
       {
-        src: '/products/390537-interior.jpg',
+        src: assetUrl('products/390537-interior.jpg'),
         alt: { en: 'Vela IV suspended above oak dining table', ru: 'Подвес Vela IV над дубовым столом' },
         kind: 'interior',
         glowOrigin: { x: 48, y: 45, radius: 56 },
       },
       {
-        src: '/products/390537-detail.png',
+        src: assetUrl('products/390537-detail.png'),
         alt: { en: 'Vela smoked glass close-up detail', ru: 'Деталь плафона из дымчатого стекла' },
         kind: 'studio',
         glowOrigin: { x: 49, y: 72, radius: 52 },
@@ -407,11 +408,11 @@ export const PRODUCTS: Product[] = [
     materials: ['Oak', 'Brass'],
     priceEur: 295,
     featuredRank: 6,
-    cardImage: '/products/table-oak-studio.jpg',
+    cardImage: assetUrl('products/table-oak-studio.jpg'),
     cardImageKind: 'interior',
     images: [
       {
-        src: '/products/table-oak-studio.jpg',
+        src: assetUrl('products/table-oak-studio.jpg'),
         alt: { en: 'Nori Oak Table Lamp studio view', ru: 'Настольная лампа Nori Oak — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 46, radius: 52 },
@@ -474,18 +475,18 @@ export const PRODUCTS: Product[] = [
     priceEur: 640,
     featuredRank: 7,
     isNew: true,
-    cardImage: '/products/39908-studio.png',
+    cardImage: assetUrl('products/39908-studio.png'),
     cardImageKind: 'studio',
-    eveningImage: '/products/39908-evening.jpg',
+    eveningImage: assetUrl('products/39908-evening.jpg'),
     images: [
       {
-        src: '/products/39908-studio.png',
+        src: assetUrl('products/39908-studio.png'),
         alt: { en: 'Stela V Monolith Floor Lamp studio view', ru: 'Торшер Stela V — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 26, radius: 52 },
       },
       {
-        src: '/products/39908-evening.jpg',
+        src: assetUrl('products/39908-evening.jpg'),
         alt: { en: 'Stela V illuminated in evening light', ru: 'Торшер Stela V в вечернем освещении' },
         kind: 'evening',
         glowOrigin: { x: 50, y: 27, radius: 54 },
@@ -547,17 +548,17 @@ export const PRODUCTS: Product[] = [
     materials: ['Brass', 'Opal Glass'],
     priceEur: 275,
     featuredRank: 8,
-    cardImage: '/products/900475-studio.png',
+    cardImage: assetUrl('products/900475-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/900475-studio.png',
+        src: assetUrl('products/900475-studio.png'),
         alt: { en: 'Linea Linear Wall Sconce studio cutout', ru: 'Бра Linea — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 50, radius: 58 },
       },
       {
-        src: '/products/900475-interior.jpg',
+        src: assetUrl('products/900475-interior.jpg'),
         alt: { en: 'Linea Wall Sconce mounted above minimalist mirror', ru: 'Бра Linea над минималистичным зеркалом' },
         kind: 'interior',
         glowOrigin: { x: 53, y: 17, radius: 52 },
@@ -619,17 +620,17 @@ export const PRODUCTS: Product[] = [
     materials: ['Brass'],
     priceEur: 310,
     featuredRank: 9,
-    cardImage: '/products/43695-studio.png',
+    cardImage: assetUrl('products/43695-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/43695-studio.png',
+        src: assetUrl('products/43695-studio.png'),
         alt: { en: 'Prisma Brass Pendant studio view', ru: 'Подвес Prisma — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 78, radius: 48 },
       },
       {
-        src: '/products/43695-interior.jpg',
+        src: assetUrl('products/43695-interior.jpg'),
         alt: { en: 'Prisma Pendant over architectural studio desk', ru: 'Подвес Prisma над рабочим столом' },
         kind: 'interior',
         glowOrigin: { x: 53, y: 21, radius: 44 },
@@ -691,23 +692,23 @@ export const PRODUCTS: Product[] = [
     materials: ['Opal Glass', 'Ceramic'],
     priceEur: 245,
     featuredRank: 10,
-    cardImage: '/products/900364-interior.jpg',
+    cardImage: assetUrl('products/900364-interior.jpg'),
     cardImageKind: 'interior',
     images: [
       {
-        src: '/products/900364-interior.jpg',
+        src: assetUrl('products/900364-interior.jpg'),
         alt: { en: 'Nube Opal Sconce installed in minimalist stone bathroom', ru: 'Светильник Nube в минималистичном интерьере' },
         kind: 'interior',
         glowOrigin: { x: 50, y: 22, radius: 52 },
       },
       {
-        src: '/products/900364-studio.jpg',
+        src: assetUrl('products/900364-studio.jpg'),
         alt: { en: 'Nube Opal Diffuser close-up', ru: 'Рассеиватель Nube — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 50, radius: 56 },
       },
       {
-        src: '/products/900364-dimensions.jpg',
+        src: assetUrl('products/900364-dimensions.jpg'),
         alt: { en: 'Nube Technical Dimensions 33 x 33 x 6.8 cm', ru: 'Технические габариты Nube 33 × 33 × 6,8 см' },
         kind: 'dimensions',
         glowOrigin: { x: 50, y: 50, radius: 50 },
@@ -769,11 +770,11 @@ export const PRODUCTS: Product[] = [
     materials: ['Ceramic', 'Brass'],
     priceEur: 460,
     featuredRank: 11,
-    cardImage: '/products/95541-studio.png',
+    cardImage: assetUrl('products/95541-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/95541-studio.png',
+        src: assetUrl('products/95541-studio.png'),
         alt: { en: 'Triad Tripod Floor Lamp studio view', ru: 'Торшер Triad — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 21, radius: 52 },
@@ -835,11 +836,11 @@ export const PRODUCTS: Product[] = [
     materials: ['Opal Glass'],
     priceEur: 490,
     featuredRank: 12,
-    cardImage: '/products/99319-studio.png',
+    cardImage: assetUrl('products/99319-studio.png'),
     cardImageKind: 'studio',
     images: [
       {
-        src: '/products/99319-studio.png',
+        src: assetUrl('products/99319-studio.png'),
         alt: { en: 'Helio Sculptural Ribbon Floor Lamp studio view', ru: 'Торшер Helio Ribbon — студийный вид' },
         kind: 'studio',
         glowOrigin: { x: 50, y: 46, radius: 56 },

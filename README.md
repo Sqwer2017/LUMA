@@ -3,6 +3,8 @@
 > **Sculptural light for quiet spaces.**  
 > A quiet-luxury Scandinavian e-commerce concept built with React, TypeScript, and Tailwind CSS — focused on editorial typography, tactile micro-interactions, and an interactive **Daylight / Evening Light** atmosphere.
 
+**Live Demo:** [sqwer2017.github.io/LUMA](https://sqwer2017.github.io/LUMA/)
+
 ---
 
 ### Preview

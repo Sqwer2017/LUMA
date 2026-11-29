@@ -11,7 +11,7 @@ import { CheckoutPage } from './pages/CheckoutPage';
 
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <StoreProvider>
         <div className="flex min-h-screen flex-col">
           <Header />

@@ -1,6 +1,7 @@
 import { ArrowRight, Moon, Sparkles, Sun } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import type { KelvinTemp } from '../types';
+import { assetUrl } from '../utils/assetUrl';
 
 const KELVIN_STYLES: Record<
   KelvinTemp,
@@ -135,7 +136,7 @@ export function HeroSection() {
         >
           {/* Base Daylight Room Render */}
           <img
-            src="/images/hero-day.jpg"
+            src={assetUrl('images/hero-day.jpg')}
             alt="LUMA architectural living room in natural Nordic morning light"
             loading="eager"
             className="absolute inset-0 h-full w-full object-cover object-center transition-all duration-1000"
@@ -147,7 +148,7 @@ export function HeroSection() {
 
           {/* Pixel-Aligned Evening Room Render (crossfades smoothly when Evening Light is ON) */}
           <img
-            src="/images/hero-evening.jpg"
+            src={assetUrl('images/hero-evening.jpg')}
             alt="LUMA architectural living room in evening twilight with glowing floor lamp"
             loading="eager"
             className="absolute inset-0 h-full w-full object-cover object-center transition-all duration-900"

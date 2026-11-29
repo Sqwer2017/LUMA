@@ -1,6 +1,7 @@
 import { Moon, Sun } from 'lucide-react';
 import { useStore } from '../context/StoreContext';
 import type { KelvinTemp } from '../types';
+import { assetUrl } from '../utils/assetUrl';
 import { Reveal } from './Motion';
 
 const EDITORIAL_KELVIN: Record<
@@ -59,7 +60,7 @@ export function EditorialSection() {
           >
             <div className="relative aspect-[16/9] w-full">
               <img
-                src="/images/editorial-interior.jpg"
+                src={assetUrl('images/editorial-interior.jpg')}
                 alt="Calm Scandinavian dining space with travertine table and opal glass pendant"
                 loading="lazy"
                 className="h-full w-full object-cover object-center transition-all duration-1000"
